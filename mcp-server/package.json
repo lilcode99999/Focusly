@@ -15,7 +15,7 @@
     "dotenv": "^16.3.1",
     "node-fetch": "^3.3.2",
     "cheerio": "^1.0.0-rc.12",
-    "sqlite3": "^5.1.6",
+    "sqlite3": "^6.0.1",
     "openai": "^4.20.1"
   },
   "devDependencies": {
